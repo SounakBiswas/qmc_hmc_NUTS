@@ -1,0 +1,3 @@
+ The Project explores doing QMC simulations of Ising models with Hybrid (Hamiltonian) Monte Carlo and the NUTS sampler.
+
+This code is not developed in github. It is added later for reasons of availability and archival

@@ -1,0 +1,23 @@
+
+void matrix_multiply_diagL_opl(double *diag, double *matrixA, double *result, int dim);
+void matrix_multiply_diagR_opl(double *matrixA, double *diag, double *result, int dim);
+void solve_from_LU(char transpose, double *A, int *ipiv, double *B, int nsites);
+void wrap_LU( double *A, int *ipiv, int dim);
+void make_q(double *U, double *tau, int N);
+void qr_w(double *U, double *S, double *tau, int *jpvt, int N) ;
+void diagonaliseA(double *x, int y, double *xeigenval, double *xeigenvec) ;
+void diagonalise_e(double *x, int y, double *xeigenval, double *xeigenvec); 
+void diagonalise(double *x, int y, double *xeigenval, double *xeigenvec) ;
+void svd(double *mat,int M,int N,double *U,double *S,double *VT) ;
+void matrix_multiply(double* matrixA, double*matrixB, double* matrixC, int dim);
+void matrix_multiply_TN(double* matrixA,double*matrixB,double* matrixC,int dim);
+void matrix_multiply_TT(double* matrixA,double*matrixB,double* matrixC,int dim);
+void matrix_multiply_NT(double* matrixA,double*matrixB,double* matrixC,int dim);
+//void matrix_operation(double* matrixA,double*matrixB,double* matrixC,int dim);
+void operation_c_plusequal_atbt(double* matrixA,double*matrixB,double* matrixC,int dim);
+void matrix_multiply_diagR(double* matrixA, double *diag, int dim);
+void matrix_multiply_diagL(double *diag, double *matrixA, int dim);
+void invert_matrix(double *A,int dim);
+void permute_rows(int iffwd, int *jpvt, double *mat, int dim);
+void permute_cols(int iffwd, int *jpvt, double *mat, int dim);
+void matrix_multiply_tr(double* mattr, double*matfull, char dir, char iftransp,  int dim);

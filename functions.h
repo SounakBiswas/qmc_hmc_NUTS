@@ -1,0 +1,17 @@
+double find_epsilon0();
+double nuts_evol_adaptive(int adaptive_steps, double target);
+void init_genrand64(unsigned long long seed);
+double genrand64_real2();
+void initialize();
+void update();
+void free_arrays();
+void measure_eq_time(double **G);
+void bin_eq_time();
+void make_lattice_triangle();
+void autocorr(double, double, double, double, double);
+void random_normal_vector(double *vec,int dim,double mean,double var);
+void hmc_evolution();
+void measurement_sweep(double *theta);
+double nuts_evol(double);
+void nuts_alloc();
+//double find_epsilon0();
